@@ -1,0 +1,42 @@
+table,field,example
+master_task_catalog,task_id,TASK-001
+master_task_catalog,task_name,Biweekly team utilization tracker update
+master_task_catalog,category,Admin
+master_task_catalog,trigger_type,Recurring
+master_task_catalog,trigger_detail,Every second Thursday
+master_task_catalog,owner_default,Lead
+master_task_catalog,stakeholders,Operations
+master_task_catalog,SLA_days,1
+master_task_catalog,priority,High
+master_task_catalog,evidence_required,Tracker link updated
+master_task_catalog,playbook_link,SOP-Admin-01
+master_task_catalog,active,Yes
+cadence_calendar,cadence_id,CAD-001
+cadence_calendar,task_id,TASK-001
+cadence_calendar,frequency,Biweekly
+cadence_calendar,day_rule,Thursday
+cadence_calendar,time_rule,10:00
+cadence_calendar,start_date,2026-05-21
+cadence_calendar,end_date,
+cadence_calendar,reminder_1,48h before
+cadence_calendar,reminder_2,4h before
+cadence_calendar,escalation_if_overdue,Yes
+event_trigger_matrix,event_id,EVT-001
+event_trigger_matrix,event_name,New Client Onboarding
+event_trigger_matrix,task_id,TASK-101
+event_trigger_matrix,due_offset,+1 day
+event_trigger_matrix,required_departments,Sales;Marketing;BD
+event_trigger_matrix,template_to_use,ONB-EMAIL-01
+event_trigger_matrix,approval_needed,Yes
+execution_board,work_item_id,WORK-0001
+execution_board,source,Recurring
+execution_board,task_id,TASK-001
+execution_board,related_account_or_project,Account Alpha
+execution_board,created_on,2026-05-14
+execution_board,due_date,2026-05-28
+execution_board,status,Not Started
+execution_board,assigned_to,Lead
+execution_board,reviewer,Operations Manager
+execution_board,notes,
+execution_board,proof_link,
+execution_board,overdue_flag,No
